@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Офисные мусорные файлы
+.~lock.*
+*.bak
+*.tmp
+*.orig
+
+# Автосохранения LibreOffice
+.~*
+*.swp
+*.swo
+
+# Системные
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Локальные конфиги (не для шаринга)
+.env
+*.local
+
+# ОС
+Thumbs.db
+
+# Временные файлы preview
+_preview_*.html
+_pre_*.html
+
+# Случайные заметки
+*.drafts.md
+*.notes.md
+NOMENCLATURE_*.md
